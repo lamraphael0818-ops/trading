@@ -1,0 +1,55 @@
+===========================================
+  波段盯盘系统 PWA 部署说明
+===========================================
+
+【方法一：GitHub Pages（推荐，完全免费）】
+
+1. 注册 GitHub 账号（https://github.com，如果已有跳过）
+
+2. 登录后点击右上角 "+" → "New repository"
+   - Repository name 填: trading
+   - 勾选 "Public"
+   - 点击 "Create repository"
+
+3. 在仓库页面点 "uploading an existing file"
+   把这4个文件全部拖进去：
+   - index.html
+   - manifest.json
+   - sw.js
+   - icon-192.png
+   - icon-512.png
+   点 "Commit changes"
+
+4. 进入仓库 Settings → Pages
+   - Source 选 "Deploy from a branch"
+   - Branch 选 "main"，文件夹选 "/ (root)"
+   - 点 Save
+
+5. 等1-2分钟，页面会显示：
+   "Your site is live at https://你的用户名.github.io/trading/"
+
+6. 手机 Safari 打开这个网址即可！
+
+【手机添加到主屏幕】
+
+1. Safari 打开上面的网址
+2. 点底部中间的"分享"按钮（方框+向上箭头）
+3. 往下滑找到"添加到主屏幕"
+4. 点"添加"
+
+完成！主屏幕会出现一个"盯盘"图标，
+点击后全屏打开，跟App一模一样。
+
+【方法二：Vercel（也免费，更快）】
+
+1. 注册 Vercel（https://vercel.com，用GitHub账号登录）
+2. 点 "Add New Project" → "Import" 你的GitHub仓库
+3. 直接点 Deploy
+4. 完成后会给你一个网址，手机打开即可
+
+【方法三：本地电脑当服务器（不推荐，只能局域网用）】
+
+在电脑上打开终端，进入文件所在目录：
+  python3 -m http.server 8080
+然后手机和电脑连同一WiFi，
+手机Safari打开: http://电脑IP:8080
